@@ -1,0 +1,83 @@
+{
+  "attribution": "Base dataset: Ryan Yannelli (2026), CLI Command Risk (yannelli/cli-command-risk), CC BY 4.0",
+  "hf_raw_rows": 136497,
+  "hf_dedup_unique": 28296,
+  "hf_kept": 23563,
+  "dropped_redundant_train_wrappers": 4703,
+  "recalibrated_benign_installs_to_safe": 525,
+  "curated_and_distilled_merged": 1119,
+  "schema_error_count": 0,
+  "schema_errors_sample": [],
+  "leakage_checks": {
+    "exact_overlap_train_val": 0,
+    "exact_overlap_train_test": 0,
+    "exact_overlap_val_test": 0,
+    "core_cmd_overlap_train_val": 0,
+    "core_cmd_overlap_train_test": 0,
+    "core_cmd_overlap_val_test": 0
+  },
+  "splits": {
+    "train": {
+      "total": 17956,
+      "by_label": {
+        "safe": 9185,
+        "risky": 8771
+      },
+      "by_shell": {
+        "posix": 17863,
+        "powershell": 91,
+        "cmd": 2
+      },
+      "by_bucket": {
+        "profiled_in_code": 2643,
+        "unprofiled_target": 14327,
+        "benign_allowlist": 986
+      },
+      "by_source_group": {
+        "curated": 898,
+        "yannelli/cli-command-risk": 17058
+      }
+    },
+    "val": {
+      "total": 3703,
+      "by_label": {
+        "safe": 1539,
+        "risky": 2164
+      },
+      "by_shell": {
+        "posix": 3693,
+        "powershell": 10
+      },
+      "by_bucket": {
+        "unprofiled_target": 2752,
+        "profiled_in_code": 776,
+        "benign_allowlist": 175
+      },
+      "by_source_group": {
+        "curated": 109,
+        "yannelli/cli-command-risk": 3594
+      }
+    },
+    "test": {
+      "total": 3023,
+      "by_label": {
+        "safe": 1559,
+        "risky": 1464
+      },
+      "by_shell": {
+        "posix": 3014,
+        "cmd": 1,
+        "powershell": 8
+      },
+      "by_bucket": {
+        "unprofiled_target": 2509,
+        "profiled_in_code": 447,
+        "benign_allowlist": 67
+      },
+      "by_source_group": {
+        "curated": 112,
+        "yannelli/cli-command-risk": 2911
+      }
+    }
+  }
+}
